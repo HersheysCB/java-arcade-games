@@ -1,5 +1,8 @@
 .DS_Store
+.classpath
+.project
 .settings/
 bin/
 *.class
 *.jar
+999_Shooter_Rubric (1).docx
